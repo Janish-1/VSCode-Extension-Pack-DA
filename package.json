@@ -1,8 +1,9 @@
 {
   "name": "database-admin",
   "displayName": "Database Admin",
-  "description": "AI-free database administration kit: SQL Server, PostgreSQL, MySQL, MongoDB, Redis, SQLite, Oracle, Cosmos DB, plus containers and infrastructure tooling.",
-  "version": "0.1.0",
+  "description": "AI-free database administration kit: SQL Server, PostgreSQL, MySQL, MongoDB, Redis, SQLite, Oracle, Cosmos DB, Prisma and container tooling.",
+  "publisher": "JanishPancholi",
+  "version": "0.2.0",
   "publisher": "JanishPancholi",
   "license": "MIT",
   "engines": {
@@ -22,18 +23,6 @@
   ],
   "extensionPack": [
     "eamodio.gitlens",
-    "mhutchie.git-graph",
-    "codezombiech.gitignore",
-
-    "editorconfig.editorconfig",
-    "usernamehw.errorlens",
-    "gruntfuggly.todo-tree",
-    "humao.rest-client",
-    "mechatroner.rainbow-csv",
-    "redhat.vscode-yaml",
-    "tamasfe.even-better-toml",
-    "bierner.markdown-mermaid",
-
     "ms-mssql.mssql",
     "ms-ossdata.vscode-pgsql",
     "mongodb.mongodb-vscode",
@@ -42,25 +31,8 @@
     "oracle.oracledevtools",
     "qwtel.sqlite-viewer",
     "prisma.prisma",
-
     "cweijan.vscode-database-client2",
-    "mtxr.sqltools",
-    "mtxr.sqltools-driver-pg",
-    "mtxr.sqltools-driver-mysql",
-    "mtxr.sqltools-driver-sqlite",
-    "mtxr.sqltools-driver-mssql",
-
-    "adpyke.vscode-sql-formatter",
     "dorzey.vscode-sqlfluff",
-
-    "ms-azuretools.vscode-containers",
-    "ms-kubernetes-tools.vscode-kubernetes-tools",
-    "hashicorp.terraform",
-    "redhat.ansible",
-    "timonwong.shellcheck",
-
-    "ms-vscode-remote.remote-ssh",
-    "ms-vscode-remote.remote-wsl",
-    "ms-vscode-remote.remote-containers"
+    "ms-azuretools.vscode-containers"
   ]
 }
